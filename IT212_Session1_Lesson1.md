@@ -1,0 +1,1 @@
+Chọn phương án B vì đây là cách làm phù hợp với mô hình Augmented Developer, trong đó lập trình viên kết hợp năng lực tư duy, phân tích và kiểm chứng của con người với khả năng hỗ trợ của AI để nâng cao hiệu quả và chất lượng phát triển phần mềm.
